@@ -3,5 +3,6 @@
 *.in
 template.cpp
 *.json
-generator.jsmain
+generator.js
+main
 .claude/
