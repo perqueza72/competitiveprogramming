@@ -1,16 +1,10 @@
-mod problem_1493;
+mod p_3195_find_the_minimum_area_to_cover_all_ones_i;
 
 fn main() {
-    let r = problem_1493::longest_subarray(vec![0,1,1,1,0,1,1,0,1]);
-    print!("Result: {}\n", r);
+    let v = vec![vec![0, 1, 0], vec![1, 0, 1]];
 
-    let r = problem_1493::longest_subarray(vec![1,1,1]);
-    print!("Result: {}\n", r);
+    let r = p_3195_find_the_minimum_area_to_cover_all_ones_i::minimum_area(v);
 
-    let r = problem_1493::longest_subarray(vec![1,1,0,1]);
-    print!("Result: {}\n", r);
-
-    let r = problem_1493::longest_subarray(vec![0]);
-    print!("Result: {}\n", r);
+    println!("Result: {}", r);
 
 }
